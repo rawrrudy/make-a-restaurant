@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://oq3w81rplsn2"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_b8xij"]
+radius = 0.35
+height = 1.8
+
+[node name="Player" type="CharacterBody3D" unique_id=1932781361]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1491738750]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9, 0)
+shape = SubResource("CapsuleShape3D_b8xij")
+
+[node name="Head" type="Node3D" parent="." unique_id=1017108104]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6, 0)
+
+[node name="Camera3D" type="Camera3D" parent="Head" unique_id=1056594594]
